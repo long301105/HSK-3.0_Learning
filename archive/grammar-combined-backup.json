@@ -1,0 +1,1732 @@
+[
+ {
+  "level": 1,
+  "title": "Trật tự câu cơ bản S + V + O",
+  "pattern": "Chủ ngữ + động từ + tân ngữ",
+  "explain": "Động từ tiếng Trung thường đứng sau chủ ngữ và trước tân ngữ; không chia theo ngôi.",
+  "cn": "我学习汉语。",
+  "py": "Wǒ xuéxí Hànyǔ.",
+  "vi": "Tôi học tiếng Trung.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "Câu với 是 (shì)",
+  "pattern": "A + 是 + B",
+  "explain": "Dùng 是 để nối hai danh từ, giới thiệu hoặc xác định. Thường không dùng 是 trước tính từ.",
+  "cn": "她是我的老师。",
+  "py": "Tā shì wǒ de lǎoshī.",
+  "vi": "Cô ấy là giáo viên của tôi.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "Câu hỏi 吗 (ma)",
+  "pattern": "Câu trần thuật + 吗？",
+  "explain": "Thêm 吗 cuối câu để tạo câu hỏi có/không; không đảo trật tự câu.",
+  "cn": "你是学生吗？",
+  "py": "Nǐ shì xuésheng ma?",
+  "vi": "Bạn là học sinh phải không?",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Câu hỏi với từ để hỏi",
+  "pattern": "Từ hỏi ở đúng vị trí thông tin cần hỏi",
+  "explain": "谁、什么、哪儿、几、多少 đứng tại vị trí câu trả lời sẽ xuất hiện; không thêm 吗.",
+  "cn": "你想喝什么？",
+  "py": "Nǐ xiǎng hē shénme?",
+  "vi": "Bạn muốn uống gì?",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Sở hữu và định ngữ với 的",
+  "pattern": "Người / tính chất + 的 + danh từ",
+  "explain": "的 nối thành phần bổ nghĩa với danh từ; với quan hệ thân thuộc gần gũi đôi khi có thể lược bỏ.",
+  "cn": "这是我的书。",
+  "py": "Zhè shì wǒ de shū.",
+  "vi": "Đây là sách của tôi.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 1,
+  "title": "Phủ định 不 và 没(有)",
+  "pattern": "不 + động từ / tính từ · 没(有) + động từ / 有",
+  "explain": "不 thường phủ định thói quen, hiện tại hoặc tương lai; 没(有) thường phủ định sự việc đã xảy ra hoặc ý “không có”.",
+  "cn": "我今天没去学校，也不想出门。",
+  "py": "Wǒ jīntiān méi qù xuéxiào, yě bù xiǎng chūmén.",
+  "vi": "Hôm nay tôi không đến trường, cũng không muốn ra ngoài.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 1,
+  "title": "Câu vị ngữ tính từ",
+  "pattern": "Chủ ngữ + 很 / 不 + tính từ",
+  "explain": "Tính từ có thể trực tiếp làm vị ngữ. 很 thường làm câu tự nhiên, không nhất thiết mang nghĩa “rất”.",
+  "cn": "今天很冷。",
+  "py": "Jīntiān hěn lěng.",
+  "vi": "Hôm nay trời lạnh.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "Câu tồn tại với 有",
+  "pattern": "Địa điểm + 有 + người / vật",
+  "explain": "Nói rằng có ai hoặc vật gì ở một nơi. Dùng 没有 để phủ định.",
+  "cn": "桌子上有一本书。",
+  "py": "Zhuōzi shàng yǒu yì běn shū.",
+  "vi": "Trên bàn có một quyển sách.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 1,
+  "title": "Lượng từ",
+  "pattern": "Số từ + lượng từ + danh từ",
+  "explain": "Danh từ thường cần lượng từ sau số từ hoặc từ chỉ định. 个 là lượng từ phổ biến; 本 dùng với sách.",
+  "cn": "我买了两本书。",
+  "py": "Wǒ mǎi le liǎng běn shū.",
+  "vi": "Tôi đã mua hai quyển sách.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 1,
+  "title": "Thời gian trong câu",
+  "pattern": "Chủ ngữ + thời gian + động từ + tân ngữ",
+  "explain": "Thời gian thường đứng sau chủ ngữ, trước động từ; cũng có thể đưa lên đầu câu để nhấn mạnh.",
+  "cn": "我明天上午去医院。",
+  "py": "Wǒ míngtiān shàngwǔ qù yīyuàn.",
+  "vi": "Sáng mai tôi đi bệnh viện.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 1,
+  "title": "Địa điểm với 在",
+  "pattern": "Chủ ngữ + 在 + địa điểm + động từ",
+  "explain": "在 đứng trước động từ để nêu nơi diễn ra hành động. Câu hỏi có thể dùng 在哪儿？",
+  "cn": "他在家看电视。",
+  "py": "Tā zài jiā kàn diànshì.",
+  "vi": "Anh ấy xem tivi ở nhà.",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Đang ở đâu: 在 + nơi chốn",
+  "pattern": "Chủ ngữ + 在 + địa điểm",
+  "explain": "在 làm động từ vị trí, trả lời câu hỏi người/vật đang ở đâu.",
+  "cn": "老师在教室。",
+  "py": "Lǎoshī zài jiàoshì.",
+  "vi": "Thầy/cô giáo ở trong lớp.",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Động từ năng nguyện 会",
+  "pattern": "会 + động từ",
+  "explain": "会 diễn tả kỹ năng đã học hoặc khả năng có thể thực hiện một việc.",
+  "cn": "我会说一点儿汉语。",
+  "py": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+  "vi": "Tôi biết nói một chút tiếng Trung.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 1,
+  "title": "Muốn làm gì: 想",
+  "pattern": "想 + động từ",
+  "explain": "想 diễn tả mong muốn hoặc dự định nhẹ nhàng.",
+  "cn": "周末我想去看电影。",
+  "py": "Zhōumò wǒ xiǎng qù kàn diànyǐng.",
+  "vi": "Cuối tuần tôi muốn đi xem phim.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "也 và 都",
+  "pattern": "Chủ ngữ + 也 / 都 + động từ / tính từ",
+  "explain": "也 nghĩa là “cũng”; 都 nghĩa là “đều/tất cả”, thường đứng trước động từ hoặc tính từ.",
+  "cn": "我们都喜欢喝茶。",
+  "py": "Wǒmen dōu xǐhuan hē chá.",
+  "vi": "Chúng tôi đều thích uống trà.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "Câu hỏi lựa chọn 还是",
+  "pattern": "A 还是 B？",
+  "explain": "Dùng 还是 để hỏi người nghe chọn một trong các phương án; trong câu kể dùng 或者.",
+  "cn": "你喝茶还是喝咖啡？",
+  "py": "Nǐ hē chá háishi hē kāfēi?",
+  "vi": "Bạn uống trà hay cà phê?",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Câu hỏi với 呢",
+  "pattern": "Danh từ / đại từ + 呢？",
+  "explain": "呢 dùng trong câu hỏi ngắn, thường hỏi lại về người/vật đã được nhắc đến.",
+  "cn": "我很好，你呢？",
+  "py": "Wǒ hěn hǎo, nǐ ne?",
+  "vi": "Tôi khỏe, còn bạn thì sao?",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "的 / 得 / 地 phân biệt",
+  "pattern": "Định ngữ + 的 + danh từ · động từ + 得 + bổ ngữ",
+  "explain": "Ở cấp sơ cấp, ghi nhớ 的 bổ nghĩa danh từ; 得 nối động từ với mức độ/kết quả; 地 đứng trước động từ để bổ nghĩa cách thức.",
+  "cn": "她唱得很好。",
+  "py": "Tā chàng de hěn hǎo.",
+  "vi": "Cô ấy hát rất hay.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "Trạng thái tiếp diễn 正在",
+  "pattern": "正在 + động từ (+ 呢)",
+  "explain": "Đặt 正在 trước động từ để nhấn mạnh hành động đang diễn ra tại thời điểm nói.",
+  "cn": "妈妈正在做饭呢。",
+  "py": "Māma zhèngzài zuò fàn ne.",
+  "vi": "Mẹ đang nấu cơm.",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 2,
+  "title": "了: hành động đã hoàn thành",
+  "pattern": "Chủ ngữ + động từ + 了 + tân ngữ",
+  "explain": "了 sau động từ thường đánh dấu hành động đã xảy ra/hoàn tất; không đồng nghĩa máy móc với thì quá khứ.",
+  "cn": "我买了一杯咖啡。",
+  "py": "Wǒ mǎi le yì bēi kāfēi.",
+  "vi": "Tôi đã mua một cốc cà phê.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "了: tình huống thay đổi",
+  "pattern": "Tình huống mới + 了",
+  "explain": "了 cuối câu có thể báo hiệu trạng thái mới hoặc sự thay đổi; ngữ cảnh quyết định cách hiểu.",
+  "cn": "天黑了，我们回家吧。",
+  "py": "Tiān hēi le, wǒmen huí jiā ba.",
+  "vi": "Trời tối rồi, chúng ta về nhà thôi.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Trải nghiệm với 过",
+  "pattern": "Động từ + 过 + tân ngữ",
+  "explain": "过 đứng sau động từ để nói người nói đã từng trải qua việc gì. Phủ định thường là 没(有) + động từ + 过.",
+  "cn": "你去过中国吗？",
+  "py": "Nǐ qù guo Zhōngguó ma?",
+  "vi": "Bạn đã từng đến Trung Quốc chưa?",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Trạng thái duy trì với 着",
+  "pattern": "Động từ + 着",
+  "explain": "着 mô tả trạng thái đang được duy trì; thường gặp với động từ mặc, mở, ngồi, đứng.",
+  "cn": "门开着，进去吧。",
+  "py": "Mén kāi zhe, jìnqu ba.",
+  "vi": "Cửa đang mở, vào đi.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "So sánh hơn với 比",
+  "pattern": "A + 比 + B + tính từ",
+  "explain": "Đặt 比 giữa hai đối tượng, tính từ theo sau. Không đặt 很 trước tính từ trong mẫu so sánh cơ bản.",
+  "cn": "今天比昨天暖和。",
+  "py": "Jīntiān bǐ zuótiān nuǎnhuo.",
+  "vi": "Hôm nay ấm hơn hôm qua.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "So sánh ngang bằng 一样",
+  "pattern": "A + 跟 / 和 + B + 一样 + tính từ",
+  "explain": "一样 diễn tả hai người/vật có mức độ hoặc đặc điểm ngang nhau.",
+  "cn": "我跟姐姐一样高。",
+  "py": "Wǒ gēn jiějie yíyàng gāo.",
+  "vi": "Tôi cao bằng chị gái.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "So sánh kém 没有",
+  "pattern": "A + 没有 + B + tính từ",
+  "explain": "Nói A không bằng B về một đặc điểm; đừng nhầm với 没有 nghĩa là “không có”.",
+  "cn": "这家饭店没有那家贵。",
+  "py": "Zhè jiā fàndiàn méiyǒu nà jiā guì.",
+  "vi": "Nhà hàng này không đắt bằng nhà hàng kia.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "Mức độ với 太……了",
+  "pattern": "太 + tính từ + 了",
+  "explain": "Biểu thị mức độ cao, thường là quá/ rất; có thể thêm 不 để nói “không quá…”.",
+  "cn": "这件衣服太贵了。",
+  "py": "Zhè jiàn yīfu tài guì le.",
+  "vi": "Bộ quần áo này đắt quá.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "Cấu trúc 是……的",
+  "pattern": "是 + thành phần nhấn mạnh + động từ + 的",
+  "explain": "Nhấn mạnh thời gian, địa điểm, cách thức của một sự việc thường đã xảy ra; không dùng để kể mọi hành động quá khứ.",
+  "cn": "我是昨天到北京的。",
+  "py": "Wǒ shì zuótiān dào Běijīng de.",
+  "vi": "Tôi đến Bắc Kinh vào hôm qua.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 2,
+  "title": "Bổ ngữ kết quả",
+  "pattern": "Động từ + 完 / 好 / 到 / 见 / 懂",
+  "explain": "Bổ ngữ đứng sau động từ cho biết kết quả. Phủ định thường dùng 没 + động từ + bổ ngữ.",
+  "cn": "我听懂老师的话了。",
+  "py": "Wǒ tīngdǒng lǎoshī de huà le.",
+  "vi": "Tôi đã nghe hiểu lời thầy/cô.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 2,
+  "title": "Bổ ngữ khả năng",
+  "pattern": "Động từ + 得 / 不 + bổ ngữ",
+  "explain": "得 diễn tả làm được và 不 diễn tả không thể đạt kết quả; ví dụ 看得懂 / 看不懂.",
+  "cn": "这个字我看不懂。",
+  "py": "Zhège zì wǒ kàn bu dǒng.",
+  "vi": "Chữ này tôi đọc không hiểu.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 2,
+  "title": "Bổ ngữ mức độ 得",
+  "pattern": "Động từ + 得 + tính từ / cụm mô tả",
+  "explain": "得 nối động từ với phần miêu tả mức độ hoặc cách hành động diễn ra.",
+  "cn": "他汉语说得很流利。",
+  "py": "Tā Hànyǔ shuō de hěn liúlì.",
+  "vi": "Anh ấy nói tiếng Trung rất lưu loát.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "Câu 把",
+  "pattern": "Chủ ngữ + 把 + tân ngữ + động từ + kết quả",
+  "explain": "把 đưa tân ngữ đã xác định lên trước động từ để nhấn mạnh cách xử lý hoặc kết quả tác động lên nó.",
+  "cn": "请把门关上。",
+  "py": "Qǐng bǎ mén guān shàng.",
+  "vi": "Xin hãy đóng cửa lại.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 2,
+  "title": "Câu bị động 被",
+  "pattern": "Người/vật chịu tác động + 被 + tác nhân + động từ",
+  "explain": "被 đánh dấu câu bị động. Tác nhân có thể được lược bỏ khi không quan trọng.",
+  "cn": "我的手机被弟弟拿走了。",
+  "py": "Wǒ de shǒujī bèi dìdi ná zǒu le.",
+  "vi": "Điện thoại của tôi bị em trai lấy đi rồi.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 2,
+  "title": "Câu liên động: 去 / 来 + động từ",
+  "pattern": "去 / 来 + địa điểm + động từ",
+  "explain": "Hai động từ nối tiếp thể hiện hướng di chuyển và mục đích của hành động.",
+  "cn": "我去商店买水果。",
+  "py": "Wǒ qù shāngdiàn mǎi shuǐguǒ.",
+  "vi": "Tôi đi cửa hàng mua trái cây.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 2,
+  "title": "Cho / hướng đến: 给",
+  "pattern": "给 + người + động từ",
+  "explain": "给 có thể đứng trước người nhận trong cấu trúc “làm gì cho ai”.",
+  "cn": "我给朋友打电话。",
+  "py": "Wǒ gěi péngyou dǎ diànhuà.",
+  "vi": "Tôi gọi điện cho bạn.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 2,
+  "title": "Bổ ngữ xu hướng 来 / 去",
+  "pattern": "Động từ + 来 / 去",
+  "explain": "来 chỉ chuyển động về phía người nói/điểm quy chiếu; 去 chỉ chuyển động ra xa điểm đó.",
+  "cn": "请进来坐。",
+  "py": "Qǐng jìnlai zuò.",
+  "vi": "Mời vào đây ngồi.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 2,
+  "title": "Cách thức và đồng hành 着",
+  "pattern": "Động từ 1 + 着 + động từ 2",
+  "explain": "Động tác thứ nhất tạo tư thế/cách thức đi kèm hành động chính phía sau.",
+  "cn": "她笑着说：“没关系。”",
+  "py": "Tā xiào zhe shuō: “Méi guānxi.”",
+  "vi": "Cô ấy vừa cười vừa nói: “Không sao đâu.”",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Liệt kê với 又……又……",
+  "pattern": "又 + tính từ/động từ + 又 + tính từ/động từ",
+  "explain": "Nêu hai đặc điểm hoặc hành động cùng tồn tại.",
+  "cn": "这家店的菜又好吃又便宜。",
+  "py": "Zhè jiā diàn de cài yòu hǎochī yòu piányi.",
+  "vi": "Món ăn ở quán này vừa ngon vừa rẻ.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 2,
+  "title": "Hoặc… hoặc… 或者",
+  "pattern": "或者 A，或者 B",
+  "explain": "Dùng trong câu kể để nêu lựa chọn. Khác 还是 thường dùng trong câu hỏi lựa chọn.",
+  "cn": "星期天我们或者看电影，或者去公园。",
+  "py": "Xīngqītiān wǒmen huòzhě kàn diànyǐng, huòzhě qù gōngyuán.",
+  "vi": "Chủ nhật chúng tôi hoặc xem phim, hoặc đi công viên.",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 2,
+  "title": "Vì… nên… 因为……所以……",
+  "pattern": "因为 + nguyên nhân，所以 + kết quả",
+  "explain": "Liên kết nguyên nhân với kết quả; trong giao tiếp có thể lược bỏ 因为 hoặc 所以 khi ngữ cảnh rõ.",
+  "cn": "因为下雨，所以我们没出去。",
+  "py": "Yīnwèi xiàyǔ, suǒyǐ wǒmen méi chūqu.",
+  "vi": "Vì trời mưa nên chúng tôi không ra ngoài.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 2,
+  "title": "Trước… rồi… 先……再 / 然后……",
+  "pattern": "先 + hành động 1，再 / 然后 + hành động 2",
+  "explain": "Diễn tả thứ tự các bước hoặc hành động.",
+  "cn": "先做作业，然后看电视。",
+  "py": "Xiān zuò zuòyè, ránhòu kàn diànshì.",
+  "vi": "Làm bài tập trước, sau đó xem tivi.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 2,
+  "title": "Ngoài ra / ngoài… còn… 除了",
+  "pattern": "除了 A（以外），还 / 也 / 都……",
+  "explain": "除了 có thể nêu phần bổ sung hoặc phần bị loại trừ; chú ý nghĩa phụ thuộc vào 还/也/都 và ngữ cảnh.",
+  "cn": "除了中文以外，我还学习英文。",
+  "py": "Chúle Zhōngwén yǐwài, wǒ hái xuéxí Yīngwén.",
+  "vi": "Ngoài tiếng Trung, tôi còn học tiếng Anh.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Nếu… thì… 如果……就……",
+  "pattern": "如果 + điều kiện，就 + kết quả",
+  "explain": "Nêu giả thiết và kết quả dự kiến. 就 thường đứng trước vị ngữ của mệnh đề kết quả.",
+  "cn": "如果明天下雨，我们就不去爬山。",
+  "py": "Rúguǒ míngtiān xiàyǔ, wǒmen jiù bú qù pá shān.",
+  "vi": "Nếu ngày mai trời mưa thì chúng tôi không đi leo núi.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Chỉ cần… là… 只要……就……",
+  "pattern": "只要 + điều kiện，就 + kết quả",
+  "explain": "Nhấn mạnh chỉ cần đáp ứng điều kiện là kết quả có thể xảy ra.",
+  "cn": "只要每天练习，你就会进步。",
+  "py": "Zhǐyào měitiān liànxí, nǐ jiù huì jìnbù.",
+  "vi": "Chỉ cần luyện tập mỗi ngày, bạn sẽ tiến bộ.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Chỉ có… mới… 只有……才……",
+  "pattern": "只有 + điều kiện，才 + kết quả",
+  "explain": "Nhấn mạnh điều kiện cần thiết; khác 只要……就…… ở mức độ ràng buộc.",
+  "cn": "只有认真复习，才能考好。",
+  "py": "Zhǐyǒu rènzhēn fùxí, cái néng kǎo hǎo.",
+  "vi": "Chỉ khi ôn tập nghiêm túc thì mới thi tốt.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Tuy… nhưng… 虽然……可是……",
+  "pattern": "虽然 + nhượng bộ，可是 / 但是 + ý ngược lại",
+  "explain": "Mệnh đề sau đưa ra kết quả trái với điều người nghe có thể dự đoán từ mệnh đề trước.",
+  "cn": "虽然今天很忙，可是我还是会来。",
+  "py": "Suīrán jīntiān hěn máng, kěshì wǒ háishi huì lái.",
+  "vi": "Tuy hôm nay rất bận nhưng tôi vẫn sẽ đến.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Không những… mà còn… 不但……而且……",
+  "pattern": "不但 + ý 1，而且 + ý bổ sung",
+  "explain": "Liên kết hai thông tin, phần sau bổ sung hoặc nâng mức ý nghĩa của phần trước.",
+  "cn": "她不但会说汉语，而且说得很好。",
+  "py": "Tā búdàn huì shuō Hànyǔ, érqiě shuō de hěn hǎo.",
+  "vi": "Cô ấy không những biết nói tiếng Trung mà còn nói rất tốt.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Vừa… vừa… 一边……一边……",
+  "pattern": "一边 + hành động 1，一边 + hành động 2",
+  "explain": "Hai hành động diễn ra đồng thời, thường cùng một chủ thể.",
+  "cn": "他一边听音乐，一边做作业。",
+  "py": "Tā yìbiān tīng yīnyuè, yìbiān zuò zuòyè.",
+  "vi": "Cậu ấy vừa nghe nhạc vừa làm bài tập.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 3,
+  "title": "Lúc thì… lúc thì… 一会儿……一会儿……",
+  "pattern": "一会儿 + hành động / trạng thái 1，一会儿 + 2",
+  "explain": "Diễn tả trạng thái hoặc hành động thay đổi luân phiên trong thời gian ngắn.",
+  "cn": "孩子一会儿唱歌，一会儿跳舞。",
+  "py": "Háizi yíhuìr chànggē, yíhuìr tiàowǔ.",
+  "vi": "Đứa trẻ lúc thì hát, lúc thì nhảy.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Càng ngày càng… 越来越",
+  "pattern": "越来越 + tính từ / động từ tâm lý",
+  "explain": "Miêu tả mức độ tăng dần theo thời gian.",
+  "cn": "我的汉语越来越好了。",
+  "py": "Wǒ de Hànyǔ yuèláiyuè hǎo le.",
+  "vi": "Tiếng Trung của tôi ngày càng tốt hơn.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Càng… càng… 越……越……",
+  "pattern": "越 + hành động / mức độ，越 + kết quả",
+  "explain": "Hai thay đổi có quan hệ song song: mức độ thứ nhất tăng thì mức độ thứ hai cũng thay đổi.",
+  "cn": "你越练习，发音越自然。",
+  "py": "Nǐ yuè liànxí, fāyīn yuè zìrán.",
+  "vi": "Bạn càng luyện tập thì phát âm càng tự nhiên.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Đến mức / thậm chí 连……都……",
+  "pattern": "连 + thành phần nhấn mạnh + 都 / 也 + vị ngữ",
+  "explain": "连 nêu trường hợp bất ngờ nhất; 都/也 theo sau để nhấn mạnh.",
+  "cn": "他太忙了，连饭都没时间吃。",
+  "py": "Tā tài máng le, lián fàn dōu méi shíjiān chī.",
+  "vi": "Anh ấy bận quá, đến cả ăn cơm cũng không có thời gian.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 3,
+  "title": "Mức độ hơn nữa 更 / 还",
+  "pattern": "A + 比 + B + 更 / 还 + tính từ",
+  "explain": "更 hoặc 还 bổ sung ý “còn… hơn” trong phép so sánh.",
+  "cn": "今天比昨天还冷。",
+  "py": "Jīntiān bǐ zuótiān hái lěng.",
+  "vi": "Hôm nay còn lạnh hơn hôm qua.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 3,
+  "title": "Cuối cùng 终于",
+  "pattern": "Chủ ngữ + 终于 + động từ / kết quả",
+  "explain": "终于 nhấn mạnh kết quả đạt được sau chờ đợi hoặc nỗ lực.",
+  "cn": "我们终于找到那家饭店了。",
+  "py": "Wǒmen zhōngyú zhǎodào nà jiā fàndiàn le.",
+  "vi": "Cuối cùng chúng tôi cũng tìm thấy nhà hàng đó.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 3,
+  "title": "Nhấn mạnh mới / chỉ mới 才",
+  "pattern": "Thời gian / điều kiện + 才 + động từ",
+  "explain": "才 có thể nhấn mạnh việc xảy ra muộn, ít hơn dự kiến, hoặc chỉ sau điều kiện nhất định.",
+  "cn": "他晚上十点才回家。",
+  "py": "Tā wǎnshang shí diǎn cái huí jiā.",
+  "vi": "Mãi đến 10 giờ tối anh ấy mới về nhà.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Nhấn mạnh đã / sớm 就",
+  "pattern": "就 + động từ / số lượng / thời điểm",
+  "explain": "就 có nhiều cách dùng; ở sơ cấp thường nhấn mạnh xảy ra sớm, nhanh hoặc ngay sau điều kiện.",
+  "cn": "我早上六点就起床了。",
+  "py": "Wǒ zǎoshang liù diǎn jiù qǐchuáng le.",
+  "vi": "Sáng tôi đã dậy từ sáu giờ rồi.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Mục đích với 为了",
+  "pattern": "为了 + mục đích，+ hành động",
+  "explain": "为了 đứng trước cụm chỉ mục đích; phần sau nói hành động nhằm đạt mục đích đó.",
+  "cn": "为了身体健康，我每天运动。",
+  "py": "Wèile shēntǐ jiànkāng, wǒ měitiān yùndòng.",
+  "vi": "Để khỏe mạnh, ngày nào tôi cũng tập thể dục.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Câu hỏi phản vấn 不是……吗？",
+  "pattern": "不是 + mệnh đề + 吗？",
+  "explain": "Dùng hình thức câu hỏi để khẳng định hoặc nhấn mạnh điều người nói cho là hiển nhiên.",
+  "cn": "这不是你的书吗？",
+  "py": "Zhè bú shì nǐ de shū ma?",
+  "vi": "Đây chẳng phải là sách của bạn sao?",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Bổ ngữ kết quả: 到 / 住 / 走",
+  "pattern": "Động từ + 到 / 住 / 走",
+  "explain": "Bổ ngữ cho biết đạt được mục tiêu (到), giữ/đón chắc (住) hoặc di chuyển rời đi (走).",
+  "cn": "我终于买到票了。",
+  "py": "Wǒ zhōngyú mǎi dào piào le.",
+  "vi": "Cuối cùng tôi cũng mua được vé rồi.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 3,
+  "title": "Xu hướng kép 起來 / 下去",
+  "pattern": "Động từ + 起来 / 下去",
+  "explain": "起来 có thể chỉ bắt đầu hành động hoặc hướng lên; 下去 thường chỉ tiếp tục hành động xuống/tiếp diễn.",
+  "cn": "大家听了这个故事，都笑起来了。",
+  "py": "Dàjiā tīng le zhège gùshi, dōu xiào qǐlai le.",
+  "vi": "Mọi người nghe câu chuyện này xong đều bật cười.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Phỏng đoán 看起来 / 看来",
+  "pattern": "看起来 / 看来 + nhận xét",
+  "explain": "Dùng để đưa ra nhận xét hoặc suy đoán dựa trên những gì quan sát được.",
+  "cn": "看起来今天不会下雨。",
+  "py": "Kàn qǐlai jīntiān bú huì xiàyǔ.",
+  "vi": "Xem ra hôm nay trời sẽ không mưa.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 3,
+  "title": "Nói chung 一般来说",
+  "pattern": "一般来说，+ nhận xét khái quát",
+  "explain": "Mở đầu nhận xét thường đúng hoặc phổ biến, nhưng có thể có ngoại lệ.",
+  "cn": "一般来说，冬天这里比较冷。",
+  "py": "Yìbān lái shuō, dōngtiān zhèlǐ bǐjiào lěng.",
+  "vi": "Nói chung, mùa đông ở đây khá lạnh.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 3,
+  "title": "Đến… thì… 的话",
+  "pattern": "Điều kiện + 的话，+ kết quả",
+  "explain": "的話 đặt sau cụm điều kiện để tạo cách nói “nếu… thì…”, thường dùng trong giao tiếp.",
+  "cn": "你有时间的话，我们一起吃饭。",
+  "py": "Nǐ yǒu shíjiān de huà, wǒmen yìqǐ chī fàn.",
+  "vi": "Nếu bạn có thời gian thì chúng ta cùng ăn nhé.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 3,
+  "title": "Mục đích / kết quả qua câu liên động",
+  "pattern": "Động từ di chuyển + địa điểm + động từ mục đích",
+  "explain": "Hai động từ cùng chủ ngữ nối trực tiếp, động từ sau nêu mục đích hoặc hành động tiếp theo.",
+  "cn": "她来中国学习汉语。",
+  "py": "Tā lái Zhōngguó xuéxí Hànyǔ.",
+  "vi": "Cô ấy đến Trung Quốc học tiếng Trung.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 3,
+  "title": "Lặp lượng từ nhấn mạnh từng/mỗi",
+  "pattern": "每 + số lượng + lượng từ + danh từ",
+  "explain": "每 dùng để nói “mỗi/từng”; lượng từ đi giữa 每 và danh từ.",
+  "cn": "我每天坐一个小时的公共汽车。",
+  "py": "Wǒ měitiān zuò yí ge xiǎoshí de gōnggòng qìchē.",
+  "vi": "Mỗi ngày tôi đi xe buýt công cộng một tiếng.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 1,
+  "title": "Câu hỏi chính phản: 是不是 / 好不好",
+  "pattern": "Động từ / tính từ + 不 + động từ / tính từ？",
+  "explain": "Lặp động từ hoặc tính từ với 不 để hỏi có/không; đây là dạng câu hỏi chính phản.",
+  "cn": "你是不是越南人？",
+  "py": "Nǐ shì bu shì Yuènán rén?",
+  "vi": "Bạn có phải là người Việt Nam không?",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Vị trí: 上、下、里、前、后",
+  "pattern": "Danh từ + phương vị từ",
+  "explain": "Phương vị từ đứng sau danh từ chỉ vị trí: 桌子上 (trên bàn), 房间里 (trong phòng).",
+  "cn": "猫在桌子下面。",
+  "py": "Māo zài zhuōzi xiàmian.",
+  "vi": "Con mèo ở dưới bàn.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "Cách nói ngày tháng và giờ",
+  "pattern": "Năm + tháng + ngày · giờ + phút",
+  "explain": "Tiếng Trung thường xếp thời gian từ đơn vị lớn đến nhỏ: năm, tháng, ngày, thứ; sau đó là giờ, phút.",
+  "cn": "现在是星期五上午九点半。",
+  "py": "Xiànzài shì xīngqīwǔ shàngwǔ jiǔ diǎn bàn.",
+  "vi": "Bây giờ là 9 giờ rưỡi sáng thứ Sáu.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 1,
+  "title": "Câu hỏi với 几 và 多少",
+  "pattern": "几 + lượng từ · 多少 + danh từ / lượng từ",
+  "explain": "几 thường dùng khi dự đoán số lượng nhỏ; 多少 dùng rộng hơn để hỏi số lượng hoặc giá tiền.",
+  "cn": "你们班有多少个学生？",
+  "py": "Nǐmen bān yǒu duōshao ge xuésheng?",
+  "vi": "Lớp bạn có bao nhiêu học sinh?",
+  "topic": "Câu hỏi & phản vấn"
+ },
+ {
+  "level": 1,
+  "title": "Mệnh lệnh lịch sự với 请",
+  "pattern": "请 + người + động từ",
+  "explain": "请 dùng để đưa ra lời mời hoặc yêu cầu lịch sự; có thể đứng trước người nghe hoặc động từ.",
+  "cn": "请坐这儿。",
+  "py": "Qǐng zuò zhèr.",
+  "vi": "Mời ngồi ở đây.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 1,
+  "title": "Liên kết danh từ với 和",
+  "pattern": "Danh từ A + 和 + danh từ B",
+  "explain": "和 nối các danh từ hoặc cụm danh từ; ở trình độ sơ cấp không dùng để nối hai mệnh đề như “và” trong mọi trường hợp.",
+  "cn": "我跟朋友一起吃饭。",
+  "py": "Wǒ gēn péngyou yìqǐ chī fàn.",
+  "vi": "Tôi ăn cơm cùng bạn.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 1,
+  "title": "Động từ ly hợp: 睡觉、上课",
+  "pattern": "Chủ ngữ + động từ ly hợp",
+  "explain": "Một số từ nhìn như một từ nhưng có thể chen lượng từ/tân ngữ ở giữa khi nói số lần hoặc thời lượng: 睡了一觉、上两节课.",
+  "cn": "我每天睡八个小时的觉。",
+  "py": "Wǒ měitiān shuì bā ge xiǎoshí de jiào.",
+  "vi": "Mỗi ngày tôi ngủ tám tiếng.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Lặp động từ để nói thử / một chút",
+  "pattern": "AA · A一A · ABAB",
+  "explain": "Lặp động từ thường làm sắc thái nhẹ nhàng, ngắn hoặc mang ý thử làm; không lặp được mọi động từ trong mọi ngữ cảnh.",
+  "cn": "你先休息休息吧。",
+  "py": "Nǐ xiān xiūxi xiūxi ba.",
+  "vi": "Bạn nghỉ một lát trước đi.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 2,
+  "title": "Lặp tính từ để nhấn mạnh",
+  "pattern": "AA · AABB",
+  "explain": "Một số tính từ có thể lặp để miêu tả sinh động hoặc nhấn mạnh; dạng lặp và ngữ điệu tùy loại từ.",
+  "cn": "房间干干净净的。",
+  "py": "Fángjiān gāngānjìngjìng de.",
+  "vi": "Căn phòng sạch sẽ tinh tươm.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 2,
+  "title": "Trạng từ tần suất: 常常 / 经常",
+  "pattern": "Chủ ngữ + 常常 / 经常 + động từ",
+  "explain": "Đặt trước động từ để nói một hành động xảy ra thường xuyên.",
+  "cn": "我常常跟同学练习汉语。",
+  "py": "Wǒ chángcháng gēn tóngxué liànxí Hànyǔ.",
+  "vi": "Tôi thường luyện tiếng Trung với bạn học.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 2,
+  "title": "Đã… rồi: 已经……了",
+  "pattern": "已经 + động từ / tính từ + 了",
+  "explain": "已经 nhấn mạnh trạng thái hoặc hành động đã xảy ra; 了 cuối câu thường cho biết tình huống mới.",
+  "cn": "她已经到学校了。",
+  "py": "Tā yǐjīng dào xuéxiào le.",
+  "vi": "Cô ấy đã đến trường rồi.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Sắp… rồi: 快要 / 要……了",
+  "pattern": "快要 / 要 + động từ / sự việc + 了",
+  "explain": "Dùng để nói một sự việc sắp xảy ra; thường không đặt thời điểm cụ thể chính xác trước 快要.",
+  "cn": "火车快要开了。",
+  "py": "Huǒchē kuàiyào kāi le.",
+  "vi": "Tàu sắp chạy rồi.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Từ… đến…: 从……到……",
+  "pattern": "从 + điểm đầu + 到 + điểm cuối",
+  "explain": "Biểu thị khoảng không gian hoặc thời gian từ điểm đầu đến điểm cuối.",
+  "cn": "从我家到学校要坐半个小时的车。",
+  "py": "Cóng wǒ jiā dào xuéxiào yào zuò bàn ge xiǎoshí de chē.",
+  "vi": "Từ nhà tôi đến trường đi xe mất nửa tiếng.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Khoảng cách với 离",
+  "pattern": "A + 离 + B + gần / xa / thời lượng",
+  "explain": "离 nêu khoảng cách giữa hai địa điểm; có thể theo sau bằng 近、远 hoặc quãng thời gian/độ dài.",
+  "cn": "我家离公司不远。",
+  "py": "Wǒ jiā lí gōngsī bù yuǎn.",
+  "vi": "Nhà tôi cách công ty không xa.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Kết nối mức độ với 比较 / 挺",
+  "pattern": "比较 / 挺 + tính từ",
+  "explain": "比较 có sắc thái “khá/tương đối”; 挺…的 là cách nói thân mật “khá/rất…”.",
+  "cn": "这本书比较容易。",
+  "py": "Zhè běn shū bǐjiào róngyì.",
+  "vi": "Quyển sách này khá dễ.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "Lượng gần đúng với 多",
+  "pattern": "Số + 多 + lượng từ · số + lượng từ + 多",
+  "explain": "Cấu trúc số lượng gần đúng ở cấp sơ cấp, ví dụ 两个多小时 hoặc 一个多月; dạng dùng tùy đơn vị.",
+  "cn": "我学汉语一年多了。",
+  "py": "Wǒ xué Hànyǔ yì nián duō le.",
+  "vi": "Tôi học tiếng Trung hơn một năm rồi.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 2,
+  "title": "Đừng làm gì: 别",
+  "pattern": "别 + động từ",
+  "explain": "别 đứng trước động từ để khuyên hoặc yêu cầu ai đừng làm việc gì.",
+  "cn": "别忘了带手机。",
+  "py": "Bié wàng le dài shǒujī.",
+  "vi": "Đừng quên mang điện thoại.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 2,
+  "title": "Ngay khi… thì… 一……就……",
+  "pattern": "一 + hành động / sự việc，就 + kết quả",
+  "explain": "Diễn tả sự việc thứ hai xảy ra ngay sau sự việc thứ nhất.",
+  "cn": "我一到家就给你打电话。",
+  "py": "Wǒ yí dào jiā jiù gěi nǐ dǎ diànhuà.",
+  "vi": "Vừa về đến nhà là tôi gọi điện cho bạn ngay.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 2,
+  "title": "Không… chút nào: 一点儿也不",
+  "pattern": "一点儿也不 + tính từ / động từ",
+  "explain": "Nhấn mạnh mức độ phủ định hoàn toàn; 一点儿 đứng trong cụm phủ định.",
+  "cn": "这道菜一点儿也不辣。",
+  "py": "Zhè dào cài yìdiǎnr yě bú là.",
+  "vi": "Món này không cay chút nào.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 2,
+  "title": "Trạng từ 再 và 又",
+  "pattern": "再 + hành động tương lai · 又 + việc lặp lại đã xảy ra",
+  "explain": "再 thường hướng về lần tiếp theo/tương lai; 又 thường nói việc đã lặp lại hoặc tái diễn.",
+  "cn": "请再说一遍，他又迟到了。",
+  "py": "Qǐng zài shuō yí biàn, tā yòu chídào le.",
+  "vi": "Xin nói lại một lần nữa, anh ấy lại đến muộn rồi.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 2,
+  "title": "Bổ ngữ thời lượng",
+  "pattern": "Động từ + thời lượng",
+  "explain": "Đặt khoảng thời gian sau động từ để nói hành động kéo dài bao lâu; với tân ngữ có thể cần lặp động từ.",
+  "cn": "我每天跑步半个小时。",
+  "py": "Wǒ měitiān pǎobù bàn ge xiǎoshí.",
+  "vi": "Mỗi ngày tôi chạy bộ nửa tiếng.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 2,
+  "title": "Câu kiêm ngữ với 请 / 叫 / 让",
+  "pattern": "Chủ ngữ + 请 / 叫 / 让 + người + hành động",
+  "explain": "Động từ thứ nhất tác động lên người đứng sau; người đó đồng thời là chủ thể của động từ tiếp theo.",
+  "cn": "老师让我明天来办公室。",
+  "py": "Lǎoshī ràng wǒ míngtiān lái bàngōngshì.",
+  "vi": "Thầy/cô bảo ngày mai tôi đến văn phòng.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 2,
+  "title": "Câu hai tân ngữ",
+  "pattern": "Chủ ngữ + động từ + người nhận + vật",
+  "explain": "Một số động từ như 给、告诉、问 có thể đi cùng người nhận và vật/nội dung.",
+  "cn": "爸爸给我买了一本词典。",
+  "py": "Bàba gěi wǒ mǎi le yì běn cídiǎn.",
+  "vi": "Bố mua cho tôi một quyển từ điển.",
+  "topic": "Cấu trúc câu đặc biệt"
+ },
+ {
+  "level": 2,
+  "title": "Địa điểm tồn tại với 着",
+  "pattern": "Địa điểm + động từ + 着 + người / vật",
+  "explain": "Mô tả sự vật ở một nơi trong một trạng thái đang duy trì, thường là 放着、坐着、站着.",
+  "cn": "门口站着一个人。",
+  "py": "Ménkǒu zhàn zhe yí ge rén.",
+  "vi": "Ở cửa đang có một người đứng.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Câu tồn tại: xuất hiện / biến mất",
+  "pattern": "Địa điểm + động từ + bổ ngữ + 了 + người / vật",
+  "explain": "Mô tả có gì xuất hiện hoặc rời khỏi một nơi; địa điểm thường đặt đầu câu.",
+  "cn": "桌子上放着一杯水。",
+  "py": "Zhuōzi shàng fàng zhe yì bēi shuǐ.",
+  "vi": "Trên bàn có đặt một cốc nước.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 3,
+  "title": "Bổ ngữ mức độ 极了 / 得很",
+  "pattern": "Tính từ + 极了 / 得很",
+  "explain": "Các cấu trúc này nhấn mạnh mức độ cao; 得 rất hay gặp trong khẩu ngữ.",
+  "cn": "今天热得很。",
+  "py": "Jīntiān rè de hěn.",
+  "vi": "Hôm nay nóng lắm.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 3,
+  "title": "Chỉ… cũng không: 一……也 / 都不 / 没",
+  "pattern": "一 + lượng từ / danh từ + 也 / 都 + 不 / 没",
+  "explain": "Nhấn mạnh phủ định hoàn toàn: “một… cũng không”.",
+  "cn": "我一个问题也没有。",
+  "py": "Wǒ yí ge wèntí yě méiyǒu.",
+  "vi": "Tôi không có lấy một câu hỏi nào.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 3,
+  "title": "Đến lúc phải… rồi: 该……了",
+  "pattern": "该 + động từ / hành động + 了",
+  "explain": "该 biểu thị thời điểm thích hợp hoặc đến lượt phải làm việc gì.",
+  "cn": "该回家了，明天还要上课。",
+  "py": "Gāi huí jiā le, míngtiān hái yào shàngkè.",
+  "vi": "Đến lúc về nhà rồi, ngày mai còn phải đi học.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Xét về…: 对……来说",
+  "pattern": "对 + người + 来说，+ nhận xét",
+  "explain": "Đưa ra nhận xét theo góc nhìn của một người/nhóm người.",
+  "cn": "对我来说，听力最难。",
+  "py": "Duì wǒ lái shuō, tīnglì zuì nán.",
+  "vi": "Đối với tôi, phần nghe là khó nhất.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 3,
+  "title": "Từ… trở đi: 从……起",
+  "pattern": "从 + mốc thời gian / địa điểm + 起",
+  "explain": "起 nêu điểm bắt đầu của một mốc hoặc khoảng thời gian.",
+  "cn": "从下个星期起，我每天早起。",
+  "py": "Cóng xià ge xīngqī qǐ, wǒ měitiān zǎoqǐ.",
+  "vi": "Bắt đầu từ tuần sau, ngày nào tôi cũng dậy sớm.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 3,
+  "title": "Kể về số lần với 次 / 遍",
+  "pattern": "Động từ + số + 次 / 遍",
+  "explain": "次 đếm số lần xảy ra; 遍 nhấn mạnh thực hiện trọn vẹn từ đầu đến cuối.",
+  "cn": "这篇课文我读了三遍。",
+  "py": "Zhè piān kèwén wǒ dú le sān biàn.",
+  "vi": "Bài khóa này tôi đọc ba lần.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 3,
+  "title": "Bổ ngữ khả năng: 看得见 / 听不见",
+  "pattern": "Động từ + 得 / 不 + 见 / 懂 / 到 / 完",
+  "explain": "Mở rộng cấu trúc khả năng để nói có thể hoặc không thể nhìn thấy, nghe thấy, hiểu hay hoàn thành.",
+  "cn": "声音太小，我听不见。",
+  "py": "Shēngyīn tài xiǎo, wǒ tīng bu jiàn.",
+  "vi": "Âm thanh nhỏ quá, tôi nghe không thấy.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 3,
+  "title": "So sánh không hơn: 不比",
+  "pattern": "A + 不比 + B + tính từ",
+  "explain": "Không thể kết luận A hơn B; cấu trúc này phủ định quan hệ “hơn”, không nhất thiết có nghĩa hai bên bằng nhau.",
+  "cn": "今天不比昨天冷。",
+  "py": "Jīntiān bù bǐ zuótiān lěng.",
+  "vi": "Hôm nay không lạnh hơn hôm qua.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 3,
+  "title": "So sánh số lượng / thời gian",
+  "pattern": "A + 比 + B + nhiều / ít / sớm / muộn + động từ + lượng",
+  "explain": "Dùng 比 để so sánh số lượng hoặc thời lượng đi cùng hành động.",
+  "cn": "姐姐比我早起半个小时。",
+  "py": "Jiějie bǐ wǒ zǎo qǐ bàn ge xiǎoshí.",
+  "vi": "Chị gái dậy sớm hơn tôi nửa tiếng.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 3,
+  "title": "Mệnh đề điều kiện rút gọn 了……就……",
+  "pattern": "Việc 1 + 了，就 + việc 2",
+  "explain": "Cách nói rút gọn khẩu ngữ, cho biết việc thứ hai diễn ra ngay khi việc đầu tiên hoàn tất.",
+  "cn": "下了课我们就去吃饭。",
+  "py": "Xià le kè wǒmen jiù qù chī fàn.",
+  "vi": "Tan học xong chúng ta đi ăn ngay.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Không phải… mà là…",
+  "pattern": "不是 A，而是 B",
+  "explain": "Dùng để phủ định phần A và đính chính bằng B; 而是 đứng trước thông tin đúng.",
+  "cn": "他不是不想帮忙，而是今天没有时间。",
+  "py": "Tā bú shì bù xiǎng bāngmáng, érshì jīntiān méiyǒu shíjiān.",
+  "vi": "Không phải anh ấy không muốn giúp, mà hôm nay anh ấy không có thời gian.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Vừa… vừa…: 既……又……",
+  "pattern": "既 + đặc điểm / hành động 1，又 / 也 + 2",
+  "explain": "Nối hai đặc điểm hoặc hành động cùng đúng; thường mang sắc thái trang trọng hơn 又……又…… ở cấp sơ cấp.",
+  "cn": "这座城市既安静又方便。",
+  "py": "Zhè zuò chéngshì jì ānjìng yòu fāngbiàn.",
+  "vi": "Thành phố này vừa yên tĩnh vừa thuận tiện.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 4,
+  "title": "Một mặt… mặt khác…",
+  "pattern": "一方面 A，另一方面 B",
+  "explain": "Dùng để trình bày hai khía cạnh song song của một vấn đề.",
+  "cn": "一方面要保护环境，另一方面也要发展经济。",
+  "py": "Yì fāngmiàn yào bǎohù huánjìng, lìng yì fāngmiàn yě yào fāzhǎn jīngjì.",
+  "vi": "Một mặt cần bảo vệ môi trường, mặt khác cũng cần phát triển kinh tế.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Đã… thì… 既然……就……",
+  "pattern": "既然 + điều đã biết，就 + quyết định / kết quả",
+  "explain": "既然 đưa ra tiền đề đã được thừa nhận; mệnh đề sau thường là hệ quả hợp lý hoặc lời khuyên.",
+  "cn": "既然你已经决定了，就别再犹豫了。",
+  "py": "Jìrán nǐ yǐjīng juédìng le, jiù bié zài yóuyù le.",
+  "vi": "Đã quyết định rồi thì đừng do dự nữa.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Bất kể… đều… 不管 / 无论……都……",
+  "pattern": "不管 / 无论 + cụm hỏi / lựa chọn，都 / 也 + kết quả",
+  "explain": "Biểu thị kết quả không thay đổi dù điều kiện nào xảy ra; thường đi cùng 都 hoặc 也.",
+  "cn": "不管遇到什么困难，我们都要坚持。",
+  "py": "Bùguǎn yùdào shénme kùnnan, wǒmen dōu yào jiānchí.",
+  "vi": "Dù gặp khó khăn gì, chúng ta cũng phải kiên trì.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Cho dù… cũng… 即使……也……",
+  "pattern": "即使 + giả thiết，(也) + kết quả",
+  "explain": "Nêu tình huống giả định mạnh để nhấn rằng kết quả sau vẫn không đổi.",
+  "cn": "即使下雨，比赛也会照常举行。",
+  "py": "Jíshǐ xiàyǔ, bǐsài yě huì zhàocháng jǔxíng.",
+  "vi": "Cho dù trời mưa, trận đấu vẫn diễn ra như thường.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Ngoại trừ… mới… 除非……才……",
+  "pattern": "除非 + điều kiện，才 + kết quả",
+  "explain": "Nêu điều kiện cần thiết, thường mang nghĩa “nếu không có… thì sẽ không…”.",
+  "cn": "除非你亲自去问，才会知道结果。",
+  "py": "Chúfēi nǐ qīnzì qù wèn, cái huì zhīdào jiéguǒ.",
+  "vi": "Trừ khi bạn tự đi hỏi, nếu không sẽ chẳng biết kết quả.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Nếu không thì… 否则",
+  "pattern": "Mệnh đề điều kiện / yêu cầu，否则 + hậu quả",
+  "explain": "否则 giới thiệu hậu quả nếu điều kiện hoặc yêu cầu trước đó không được thực hiện.",
+  "cn": "快点儿出发，否则我们会迟到。",
+  "py": "Kuài diǎnr chūfā, fǒuzé wǒmen huì chídào.",
+  "vi": "Mau xuất phát đi, nếu không chúng ta sẽ đến muộn.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Không những… thậm chí… 甚至",
+  "pattern": "Mệnh đề, 甚至 + thông tin bất ngờ / mạnh hơn",
+  "explain": "甚至 bổ sung trường hợp nổi bật hơn, thường làm ý trước được nhấn mạnh.",
+  "cn": "他每天学习十个小时，甚至周末也不休息。",
+  "py": "Tā měitiān xuéxí shí ge xiǎoshí, shènzhì zhōumò yě bù xiūxi.",
+  "vi": "Ngày nào anh ấy cũng học mười tiếng, thậm chí cuối tuần cũng không nghỉ.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Bởi vậy / do đó: 因此",
+  "pattern": "Nguyên nhân / sự việc，因此 + kết luận",
+  "explain": "因此 nối kết quả có tính logic hoặc trang trọng; thường đứng đầu mệnh đề sau.",
+  "cn": "天气突然变冷，因此学校取消了户外活动。",
+  "py": "Tiānqì tūrán biàn lěng, yīncǐ xuéxiào qǔxiāo le hùwài huódòng.",
+  "vi": "Thời tiết đột ngột trở lạnh, vì vậy trường hủy hoạt động ngoài trời.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Mức độ: 十分、更加、尤其",
+  "pattern": "十分 / 更加 / 尤其 + tính từ / động từ tâm lý",
+  "explain": "十分 nhấn mạnh mức độ; 更加 là “càng hơn”; 尤其 nêu điểm đặc biệt nổi bật.",
+  "cn": "这本书十分有意思，尤其是最后一章。",
+  "py": "Zhè běn shū shífēn yǒuyìsi, yóuqí shì zuìhòu yì zhāng.",
+  "vi": "Quyển sách này rất thú vị, nhất là chương cuối.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Phạm vi: 至少、仅仅、共",
+  "pattern": "副词 + cụm số lượng / động từ",
+  "explain": "至少 chỉ mức thấp nhất; 仅/仅仅 giới hạn “chỉ”; 共 cho biết tổng cộng.",
+  "cn": "这次活动至少需要二十个人参加。",
+  "py": "Zhè cì huódòng zhìshǎo xūyào èrshí ge rén cānjiā.",
+  "vi": "Hoạt động lần này cần ít nhất hai mươi người tham gia.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 4,
+  "title": "Tần suất và lặp lại: 往往、偶尔、再次",
+  "pattern": "Chủ ngữ + trạng từ tần suất + vị ngữ",
+  "explain": "往往 chỉ việc thường xảy ra trong điều kiện quen thuộc; 偶尔 là thỉnh thoảng; 再次 là lần nữa.",
+  "cn": "他往往先听完别人的意见，再说自己的想法。",
+  "py": "Tā wǎngwǎng xiān tīng wán biérén de yìjiàn, zài shuō zìjǐ de xiǎngfǎ.",
+  "vi": "Anh ấy thường nghe hết ý kiến người khác rồi mới nói suy nghĩ của mình.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Dù… nhưng… 尽管……但是……",
+  "pattern": "尽管 + sự thật，但是 / 可是 + kết quả trái kỳ vọng",
+  "explain": "Nhấn mạnh mệnh đề nhượng bộ là sự thật, nhưng kết quả không bị thay đổi bởi điều đó.",
+  "cn": "尽管路很远，但是我们还是按时到了。",
+  "py": "Jǐnguǎn lù hěn yuǎn, dànshì wǒmen háishi ànshí dào le.",
+  "vi": "Tuy đường xa nhưng chúng tôi vẫn đến đúng giờ.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Không những… mà còn… 不仅……而且……",
+  "pattern": "不仅 + ý 1，而且 + ý 2",
+  "explain": "Cấu trúc liên kết trang trọng, nhấn mạnh phần sau bổ sung hoặc nâng ý phần trước.",
+  "cn": "这项工作不仅需要经验，而且需要耐心。",
+  "py": "Zhè xiàng gōngzuò bùjǐn xūyào jīngyàn, érqiě xūyào nàixīn.",
+  "vi": "Công việc này không chỉ cần kinh nghiệm mà còn cần sự kiên nhẫn.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Nói về số liệu: 倍、百分之、左右",
+  "pattern": "số + 倍 · 百分之 + số · số + 左右",
+  "explain": "Cách đọc tỉ lệ phần trăm, bội số và con số xấp xỉ trong văn nói/viết.",
+  "cn": "今年的游客比去年增加了百分之二十左右。",
+  "py": "Jīnnián de yóukè bǐ qùnián zēngjiā le bǎifēnzhī èrshí zuǒyòu.",
+  "vi": "Năm nay lượng khách tăng khoảng 20% so với năm ngoái.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 4,
+  "title": "Bổ ngữ khả năng: 得了 / 不了",
+  "pattern": "Động từ + 得了 / 不了",
+  "explain": "Nói một việc có thể hoặc không thể thực hiện/hoàn tất; phụ thuộc vào khả năng hay điều kiện.",
+  "cn": "这么多工作，我一个人做不了。",
+  "py": "Zhème duō gōngzuò, wǒ yí ge rén zuò buliǎo.",
+  "vi": "Nhiều việc thế này, một mình tôi không làm xuể.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Câu hỏi tu từ: 难道……吗？",
+  "pattern": "难道 + mệnh đề + 吗？",
+  "explain": "Dùng hình thức câu hỏi để bày tỏ ngạc nhiên hoặc khẳng định mạnh rằng điều đó khó có thể đúng.",
+  "cn": "难道你真的忘了我们的约定吗？",
+  "py": "Nándào nǐ zhēn de wàng le wǒmen de yuēdìng ma?",
+  "vi": "Chẳng lẽ bạn thật sự quên cuộc hẹn của chúng ta sao?",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "So sánh kém: 不如",
+  "pattern": "A + 不如 + B (+ tính từ)",
+  "explain": "Diễn tả A không bằng B; thường dùng để so sánh hoặc khuyên chọn phương án tốt hơn.",
+  "cn": "坐地铁不如坐公交方便。",
+  "py": "Zuò dìtiě bùrú zuò gōngjiāo fāngbiàn.",
+  "vi": "Đi tàu điện ngầm không tiện bằng đi xe buýt.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 4,
+  "title": "Mệnh đề nối tiếp: 于是",
+  "pattern": "Sự việc / nguyên nhân，于是 + hành động tiếp theo",
+  "explain": "于是 cho biết hành động hoặc kết quả tiếp theo phát sinh từ tình huống vừa nêu.",
+  "cn": "外面下起了大雨，于是我们决定留下来。",
+  "py": "Wàimiàn xià qǐ le dàyǔ, yúshì wǒmen juédìng liú xiàlai.",
+  "vi": "Bên ngoài bắt đầu mưa to, thế là chúng tôi quyết định ở lại.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 4,
+  "title": "Cấu trúc định ngữ: 者、之",
+  "pattern": "danh từ / cụm động từ + 者 · A 之 B",
+  "explain": "者 có sắc thái trang trọng “người/vật làm việc…”, 之 thường nối thành phần theo lối văn viết.",
+  "cn": "参加者请在入口处登记。",
+  "py": "Cānjiāzhě qǐng zài rùkǒu chù dēngjì.",
+  "vi": "Người tham gia vui lòng đăng ký tại lối vào.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 5,
+  "title": "Một khi… thì… 一旦……便 / 就……",
+  "pattern": "一旦 + sự việc，便 / 就 + hệ quả",
+  "explain": "一旦 nêu một khi điều kiện/sự việc xảy ra; 便 thường mang sắc thái viết trang trọng hơn 就.",
+  "cn": "一旦错过这次机会，就很难再参加了。",
+  "py": "Yídàn cuòguò zhè cì jīhuì, jiù hěn nán zài cānjiā le.",
+  "vi": "Một khi bỏ lỡ cơ hội này thì rất khó tham gia lại.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Giả sử…: 假如",
+  "pattern": "假如 + giả thiết，(就) + kết quả",
+  "explain": "假如 mở đầu giả thiết, thường dùng trong văn viết hoặc lối trình bày nghiêm túc.",
+  "cn": "假如明天不能出发，我们就改签车票。",
+  "py": "Jiǎrú míngtiān bù néng chūfā, wǒmen jiù gǎiqiān chēpiào.",
+  "vi": "Giả sử ngày mai không thể khởi hành, chúng ta sẽ đổi vé tàu.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Lỡ như…: 万一",
+  "pattern": "万一 + tình huống bất lợi，(就) + cách xử lý",
+  "explain": "万一 nhấn mạnh khả năng ít gặp nhưng cần dự phòng.",
+  "cn": "万一找不到地址，你就给我打电话。",
+  "py": "Wànyī zhǎo bu dào dìzhǐ, nǐ jiù gěi wǒ dǎ diànhuà.",
+  "vi": "Lỡ không tìm được địa chỉ thì gọi cho tôi.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Cho dù… cũng…: 哪怕",
+  "pattern": "哪怕 + tình huống cực đoan，也 + lập trường / kết quả",
+  "explain": "Nhấn mạnh người nói vẫn giữ lập trường ngay cả trong tình huống bất lợi.",
+  "cn": "哪怕只剩下一天，我们也要把工作做好。",
+  "py": "Nǎpà zhǐ shèng xià yì tiān, wǒmen yě yào bǎ gōngzuò zuò hǎo.",
+  "vi": "Dù chỉ còn một ngày, chúng ta vẫn phải hoàn thành tốt công việc.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Không những không… trái lại…",
+  "pattern": "不但不 / 不但没有 + A，反而 + B",
+  "explain": "Mệnh đề sau nêu kết quả ngược với điều dự kiến; 反而 mang nghĩa trái lại.",
+  "cn": "他不但没有道歉，反而责怪了别人。",
+  "py": "Tā bùdàn méiyǒu dàoqiàn, fǎn’ér zéguài le biérén.",
+  "vi": "Anh ấy không những không xin lỗi mà trái lại còn trách người khác.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Dựa theo: 据 / 依据",
+  "pattern": "据 / 依据 + nguồn / căn cứ，+ thông tin",
+  "explain": "据 thường dùng dẫn nguồn; 依据 nhấn mạnh căn cứ hoặc cơ sở để lập luận.",
+  "cn": "据调查，越来越多的人选择骑车上班。",
+  "py": "Jù diàochá, yuèláiyuè duō de rén xuǎnzé qíchē shàngbān.",
+  "vi": "Theo khảo sát, ngày càng nhiều người chọn đi xe đạp đến chỗ làm.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 5,
+  "title": "Kể từ khi: 自从……以来",
+  "pattern": "自从 + mốc / sự việc + 以来，+ thay đổi",
+  "explain": "Nêu khoảng thời gian bắt đầu trong quá khứ và kéo dài đến hiện tại.",
+  "cn": "自从搬到这里以来，我每天都步行上班。",
+  "py": "Zìcóng bān dào zhèlǐ yǐlái, wǒ měitiān dōu bùxíng shàngbān.",
+  "vi": "Từ khi chuyển đến đây, ngày nào tôi cũng đi bộ đi làm.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 5,
+  "title": "Dọc theo / hướng về: 沿着、朝",
+  "pattern": "沿着 + tuyến đường · 朝 + hướng",
+  "explain": "沿着 nêu đường đi men theo; 朝 nêu hướng hành động hoặc chuyển động.",
+  "cn": "我们沿着河边朝南走。",
+  "py": "Wǒmen yánzhe hébiān cháo nán zǒu.",
+  "vi": "Chúng tôi đi dọc bờ sông về phía nam.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Thay cho / cùng với: 替、同",
+  "pattern": "替 + người + làm việc · 同 + người + hành động",
+  "explain": "替 nêu người được làm thay/cho; 同 là cách nói trang trọng hơn 跟, nghĩa là cùng/với.",
+  "cn": "我替同事参加了今天的会议。",
+  "py": "Wǒ tì tóngshì cānjiā le jīntiān de huìyì.",
+  "vi": "Tôi dự cuộc họp hôm nay thay cho đồng nghiệp.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 5,
+  "title": "Từ đó / nhờ đó: 从而",
+  "pattern": "hành động / điều kiện，从而 + kết quả",
+  "explain": "从而 nối hành động với hệ quả đạt được; phổ biến trong văn viết và lập luận.",
+  "cn": "我们改进了流程，从而提高了工作效率。",
+  "py": "Wǒmen gǎijìn le liúchéng, cóng’ér tígāo le gōngzuò xiàolǜ.",
+  "vi": "Chúng tôi cải tiến quy trình, nhờ đó nâng cao hiệu suất công việc.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Có thể thấy: 可见",
+  "pattern": "事实 / 现象，可见 + kết luận",
+  "explain": "可见 đưa ra kết luận suy ra từ sự kiện vừa nêu.",
+  "cn": "他准备得很充分，可见这次比赛对他很重要。",
+  "py": "Tā zhǔnbèi de hěn chōngfèn, kějiàn zhè cì bǐsài duì tā hěn zhòngyào.",
+  "vi": "Anh ấy chuẩn bị rất kỹ, có thể thấy cuộc thi này rất quan trọng với anh ấy.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 5,
+  "title": "Tóm lại: 总之",
+  "pattern": "总之 + kết luận / khái quát",
+  "explain": "Dùng để kết thúc lập luận bằng ý tổng kết.",
+  "cn": "总之，选择适合自己的方法最重要。",
+  "py": "Zǒngzhī, xuǎnzé shìhé zìjǐ de fāngfǎ zuì zhòngyào.",
+  "vi": "Tóm lại, lựa chọn phương pháp phù hợp với mình là quan trọng nhất.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Không cần thiết: 用不着",
+  "pattern": "用不着 + động từ / cụm động từ",
+  "explain": "Diễn tả không cần phải làm việc gì; sắc thái khẩu ngữ.",
+  "cn": "你用不着为这件小事担心。",
+  "py": "Nǐ yòngbuzháo wèi zhè jiàn xiǎoshì dānxīn.",
+  "vi": "Bạn không cần lo lắng vì chuyện nhỏ này.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 5,
+  "title": "Cực kỳ…: 得不得了",
+  "pattern": "Tính từ / tâm trạng + 得不得了",
+  "explain": "Đặt sau 得 để nhấn mạnh mức độ rất cao, thường dùng trong khẩu ngữ.",
+  "cn": "听到这个消息，她高兴得不得了。",
+  "py": "Tīngdào zhège xiāoxi, tā gāoxìng de bùdéliǎo.",
+  "vi": "Nghe tin này, cô ấy vui vô cùng.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 5,
+  "title": "Vừa… vừa…: A着A着",
+  "pattern": "động từ / trạng thái A + 着A着，+ sự thay đổi",
+  "explain": "Diễn tả một sự việc đang tiếp diễn thì bất ngờ chuyển sang trạng thái khác.",
+  "cn": "聊着聊着，大家都忘了时间。",
+  "py": "Liáozhe liáozhe, dàjiā dōu wàng le shíjiān.",
+  "vi": "Mải trò chuyện, mọi người đều quên mất thời gian.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 5,
+  "title": "Cứ… mãi / tới lui: A来A去",
+  "pattern": "động từ lặp + 来 + động từ lặp + 去",
+  "explain": "Miêu tả hành động lặp đi lặp lại hoặc qua lại; có thể mang sắc thái không tìm ra kết quả.",
+  "cn": "他想来想去，还是决定接受这个工作。",
+  "py": "Tā xiǎng lái xiǎng qù, háishi juédìng jiēshòu zhège gōngzuò.",
+  "vi": "Anh ấy suy nghĩ tới lui, cuối cùng vẫn quyết định nhận công việc này.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 5,
+  "title": "Không có… thì không có…",
+  "pattern": "没有 A，就没有 B",
+  "explain": "Nhấn mạnh A là điều kiện nền tảng để B hình thành hoặc tồn tại.",
+  "cn": "没有大家的帮助，就没有今天的成绩。",
+  "py": "Méiyǒu dàjiā de bāngzhù, jiù méiyǒu jīntiān de chéngjì.",
+  "vi": "Không có sự giúp đỡ của mọi người thì đã không có thành quả hôm nay.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Nguyên nhân – hệ quả: 因而",
+  "pattern": "nguyên nhân / tình huống，因而 + kết quả",
+  "explain": "因而 nối kết quả mang tính logic; thường gặp trong văn viết.",
+  "cn": "他工作认真，因而得到了大家的信任。",
+  "py": "Tā gōngzuò rènzhēn, yīn’ér dédào le dàjiā de xìnrèn.",
+  "vi": "Anh ấy làm việc nghiêm túc, vì thế nhận được sự tin tưởng của mọi người.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Động từ + 得 + cả mệnh đề",
+  "pattern": "động từ / tính từ + 得 + cụm mô tả kết quả",
+  "explain": "Bổ ngữ trạng thái có thể là một cụm vị ngữ, nêu hậu quả hoặc mức độ của hành động.",
+  "cn": "他累得一句话也不想说。",
+  "py": "Tā lèi de yí jù huà yě bù xiǎng shuō.",
+  "vi": "Anh ấy mệt đến mức chẳng muốn nói một câu.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Nhiều trạng ngữ trong câu",
+  "pattern": "thời gian + nơi chốn + cách thức + động từ",
+  "explain": "Khi có nhiều trạng ngữ, sắp xếp thông tin theo thời gian, nơi chốn và cách thức trước động từ chính.",
+  "cn": "她昨天在图书馆认真地复习了三个小时。",
+  "py": "Tā zuótiān zài túshūguǎn rènzhēn de fùxí le sān ge xiǎoshí.",
+  "vi": "Hôm qua cô ấy ôn tập chăm chỉ ở thư viện suốt ba tiếng.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 5,
+  "title": "Vừa nói là làm: 说A就A",
+  "pattern": "说 + động từ / hành động + 就 + hành động đó",
+  "explain": "Nhấn mạnh hành động xảy ra ngay, dứt khoát hoặc bất ngờ sau khi vừa nói/định làm.",
+  "cn": "他们说走就走，马上买了车票。",
+  "py": "Tāmen shuō zǒu jiù zǒu, mǎshàng mǎi le chēpiào.",
+  "vi": "Họ nói đi là đi, lập tức mua vé tàu.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 5,
+  "title": "Dù… đến đâu cũng…: 再……也……",
+  "pattern": "再 + tính từ / động từ + 也 + kết quả",
+  "explain": "Nhấn mạnh mức độ cực đoan không làm thay đổi kết luận.",
+  "cn": "这件事再困难，我们也要试一试。",
+  "py": "Zhè jiàn shì zài kùnnan, wǒmen yě yào shì yi shì.",
+  "vi": "Việc này dù khó đến đâu chúng ta cũng phải thử.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 5,
+  "title": "Chỉ… mới…: 只有…才 (mở rộng lập luận)",
+  "pattern": "只有 + điều kiện cần，才 + hệ quả",
+  "explain": "Ở văn viết, cấu trúc này thường nêu nguyên tắc hoặc điều kiện thiết yếu cho kết quả.",
+  "cn": "只有充分准备，才能抓住机会。",
+  "py": "Zhǐyǒu chōngfèn zhǔnbèi, cái néng zhuāzhù jīhuì.",
+  "vi": "Chỉ khi chuẩn bị đầy đủ mới có thể nắm bắt cơ hội.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Không chỉ… mà còn… (văn viết)",
+  "pattern": "不光 / 不仅……还 / 而且……",
+  "explain": "Biến thể thường dùng trong lập luận và bài viết, nối hai ý bổ sung.",
+  "cn": "这项计划不仅节省时间，还减少了成本。",
+  "py": "Zhè xiàng jìhuà bùjǐn jiéshěng shíjiān, hái jiǎnshǎo le chéngběn.",
+  "vi": "Kế hoạch này không chỉ tiết kiệm thời gian mà còn giảm chi phí.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Không kể… đều…: 无论",
+  "pattern": "无论 + lựa chọn / câu hỏi，(都) + kết quả",
+  "explain": "无论 bao quát mọi khả năng; thường kết hợp với 都/也.",
+  "cn": "无论结果如何，我们都应该认真总结。",
+  "py": "Wúlùn jiéguǒ rúhé, wǒmen dōu yīnggāi rènzhēn zǒngjié.",
+  "vi": "Dù kết quả thế nào, chúng ta cũng nên nghiêm túc tổng kết.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 5,
+  "title": "Từ đó suy ra: 由此可见",
+  "pattern": "由此 + 可见 + kết luận",
+  "explain": "Cụm liên kết mang tính lập luận, dùng suy ra kết luận từ dữ kiện trước đó.",
+  "cn": "由此可见，良好的习惯需要长期培养。",
+  "py": "Yóucǐ kějiàn, liánghǎo de xíguàn xūyào chángqī péiyǎng.",
+  "vi": "Từ đó có thể thấy thói quen tốt cần được rèn luyện lâu dài.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 6,
+  "title": "Phàm là… đều… 凡是……都……",
+  "pattern": "凡是 + nhóm / điều kiện，都 + kết luận",
+  "explain": "Khái quát toàn bộ thành viên hoặc trường hợp trong phạm vi được nêu.",
+  "cn": "凡是参加活动的人都要提前报名。",
+  "py": "Fánshì cānjiā huódòng de rén dōu yào tíqián bàomíng.",
+  "vi": "Tất cả những ai tham gia hoạt động đều cần đăng ký trước.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Trừ khi… mới… 除非……才 / 否则……",
+  "pattern": "除非 + điều kiện，才 + kết quả · 除非 A，否则 B",
+  "explain": "除非 nêu điều kiện đặc biệt cần thiết; 否则 giới thiệu hệ quả nếu điều kiện không xảy ra.",
+  "cn": "除非有特别重要的事，否则我不会迟到。",
+  "py": "Chúfēi yǒu tèbié zhòngyào de shì, fǒuzé wǒ bú huì chídào.",
+  "vi": "Trừ khi có việc đặc biệt quan trọng, nếu không tôi sẽ không đến muộn.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Cho dù… cũng… 就算",
+  "pattern": "就算 + nhượng bộ，也 + kết quả",
+  "explain": "Nhấn mạnh kết luận vẫn đúng ngay cả khi chấp nhận giả thiết bất lợi.",
+  "cn": "就算遇到再大的困难，也不能轻易放弃。",
+  "py": "Jiùsuàn yùdào zài dà de kùnnan, yě bù néng qīngyì fàngqì.",
+  "vi": "Cho dù gặp khó khăn lớn đến đâu cũng không thể dễ dàng từ bỏ.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Tuy… nhưng… 虽……却 / 仍……",
+  "pattern": "虽(然) + tiền đề，却 / 仍 / 但 + kết quả",
+  "explain": "Biến thể cô đọng hơn của nhượng bộ, phổ biến trong văn viết.",
+  "cn": "问题虽小，却关系到整个计划。",
+  "py": "Wèntí suī xiǎo, què guānxì dào zhěnggè jìhuà.",
+  "vi": "Vấn đề tuy nhỏ nhưng lại liên quan đến toàn bộ kế hoạch.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Để thuận tiện… 以便",
+  "pattern": "mục đích / hành động，+ 以便 + kết quả mong muốn",
+  "explain": "以便 nối hành động với mục tiêu muốn tạo điều kiện cho bước tiếp theo; sắc thái văn viết.",
+  "cn": "请把资料提前发给我，以便我做好准备。",
+  "py": "Qǐng bǎ zīliào tíqián fā gěi wǒ, yǐbiàn wǒ zuò hǎo zhǔnbèi.",
+  "vi": "Vui lòng gửi tài liệu trước để tôi tiện chuẩn bị.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Trong chừng mực…: 至于",
+  "pattern": "至于 + chủ đề / vấn đề，+ nhận xét",
+  "explain": "Chuyển sang một chủ đề cụ thể khác hoặc nêu phần còn lại của vấn đề.",
+  "cn": "至于具体安排，我们明天再讨论。",
+  "py": "Zhìyú jùtǐ ānpái, wǒmen míngtiān zài tǎolùn.",
+  "vi": "Còn về sắp xếp cụ thể, ngày mai chúng ta bàn tiếp.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 6,
+  "title": "Không ngờ…: 不料",
+  "pattern": "dự định / sự việc，不料 + kết quả bất ngờ",
+  "explain": "不料 nối tình huống trái với dự đoán; thường dùng trong văn kể chuyện.",
+  "cn": "我们本来想早点儿出发，不料车坏在半路上。",
+  "py": "Wǒmen běnlái xiǎng zǎodiǎnr chūfā, bùliào chē huài zài bànlù shàng.",
+  "vi": "Ban đầu chúng tôi định xuất phát sớm, không ngờ xe hỏng giữa đường.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 6,
+  "title": "Thành phần danh hóa với 所",
+  "pattern": "所 + động từ + 的 + danh từ",
+  "explain": "所 biến động từ thành thành phần bổ nghĩa mang sắc thái trang trọng, thường xuất hiện trong văn viết.",
+  "cn": "这是我所了解的全部情况。",
+  "py": "Zhè shì wǒ suǒ liǎojiě de quánbù qíngkuàng.",
+  "vi": "Đây là toàn bộ tình hình mà tôi biết.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 6,
+  "title": "Chưa chắc…: 未必",
+  "pattern": "Chủ ngữ + 未必 + vị ngữ",
+  "explain": "未必 phủ định mức độ chắc chắn: điều đó chưa hẳn đúng hoặc chưa chắc sẽ xảy ra.",
+  "cn": "价格高的东西未必都适合你。",
+  "py": "Jiàgé gāo de dōngxi wèibì dōu shìhé nǐ.",
+  "vi": "Đồ đắt tiền chưa chắc đều phù hợp với bạn.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 6,
+  "title": "Dù vậy / dẫu vậy: 倒是、倒",
+  "pattern": "chủ ngữ / ý đối lập + 倒(是) + nhận xét",
+  "explain": "倒 có thể tạo sắc thái đối lập nhẹ, bất ngờ hoặc nhượng bộ theo ngữ cảnh.",
+  "cn": "这家店不大，东西倒是很齐全。",
+  "py": "Zhè jiā diàn bú dà, dōngxi dàoshi hěn qíquán.",
+  "vi": "Cửa hàng này không lớn, nhưng đồ đạc lại khá đầy đủ.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Tuyệt đối / vốn dĩ: 并非、绝非",
+  "pattern": "并非 / 绝非 + điều được phủ định",
+  "explain": "Phủ định trang trọng và có tính nhấn mạnh; thường dùng để đính chính nhận định.",
+  "cn": "成功并非只靠运气。",
+  "py": "Chénggōng bìngfēi zhǐ kào yùnqi.",
+  "vi": "Thành công không phải chỉ dựa vào may mắn.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Nói về nguyên nhân: 因",
+  "pattern": "因 + nguyên nhân，+ kết quả",
+  "explain": "因 là giới từ/liên từ trang trọng giới thiệu nguyên nhân, thường gặp trong thông báo và văn bản.",
+  "cn": "因天气原因，活动将延期举行。",
+  "py": "Yīn tiānqì yuányīn, huódòng jiāng yánqī jǔxíng.",
+  "vi": "Do thời tiết, hoạt động sẽ được tổ chức muộn hơn.",
+  "topic": "Từ loại & trạng ngữ"
+ },
+ {
+  "level": 6,
+  "title": "Ngoại trừ: 除",
+  "pattern": "除 + ngoại lệ / danh từ + 以外，+ phạm vi",
+  "explain": "除 giới thiệu đối tượng bị loại trừ; thường đi với 以外, 还/也/都 tùy nghĩa.",
+  "cn": "除周末以外，他每天都去图书馆。",
+  "py": "Chú zhōumò yǐwài, tā měitiān dōu qù túshūguǎn.",
+  "vi": "Ngoài cuối tuần ra, ngày nào anh ấy cũng đến thư viện.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Nêu mức độ triệt để: 透",
+  "pattern": "động từ / tính từ + 透(了)",
+  "explain": "透 làm bổ ngữ mức độ, nhấn mạnh hoàn toàn/triệt để hoặc mức độ cực cao theo ngữ cảnh.",
+  "cn": "这件事我已经想透了。",
+  "py": "Zhè jiàn shì wǒ yǐjīng xiǎng tòu le.",
+  "vi": "Tôi đã suy nghĩ thấu đáo chuyện này rồi.",
+  "topic": "So sánh & mức độ"
+ },
+ {
+  "level": 6,
+  "title": "Lúc thì… lúc thì… 一时……一时……",
+  "pattern": "一时 + trạng thái 1，一时 + trạng thái 2",
+  "explain": "Miêu tả trạng thái thay đổi liên tục hoặc luân phiên trong cùng một quãng thời gian.",
+  "cn": "天气一时晴，一时雨，变化很快。",
+  "py": "Tiānqì yìshí qíng, yìshí yǔ, biànhuà hěn kuài.",
+  "vi": "Thời tiết lúc nắng lúc mưa, thay đổi rất nhanh.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 6,
+  "title": "Hoặc… hoặc… 要么……要么……",
+  "pattern": "要么 A，要么 B",
+  "explain": "Đưa ra hai lựa chọn, thường hàm ý phải chọn một trong hai.",
+  "cn": "我们要么坐火车去，要么改天再去。",
+  "py": "Wǒmen yàome zuò huǒchē qù, yàome gǎitiān zài qù.",
+  "vi": "Chúng ta hoặc đi tàu, hoặc để hôm khác đi.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 6,
+  "title": "Đông… tây… / đây… kia…: 东一…西一…",
+  "pattern": "东一 + hành động，西一 + hành động",
+  "explain": "Mẫu lặp khẩu ngữ miêu tả hành động rời rạc ở nhiều nơi hoặc thiếu tập trung.",
+  "cn": "他东一句西一句，说了半天也没说清楚。",
+  "py": "Tā dōng yí jù xī yí jù, shuō le bàntiān yě méi shuō qīngchu.",
+  "vi": "Anh ấy nói câu nọ câu kia nửa ngày mà vẫn không rõ ý.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 6,
+  "title": "X thì X, Y thì Y: X归X，Y归Y",
+  "pattern": "A 归 A，B 归 B",
+  "explain": "Phân biệt hai phương diện: thừa nhận một điều nhưng khẳng định điều kia là chuyện khác.",
+  "cn": "喜欢归喜欢，工作还是要认真完成。",
+  "py": "Xǐhuan guī xǐhuan, gōngzuò háishi yào rènzhēn wánchéng.",
+  "vi": "Thích thì thích, nhưng công việc vẫn phải hoàn thành nghiêm túc.",
+  "topic": "Mẫu câu & biểu đạt"
+ },
+ {
+  "level": 6,
+  "title": "Đã… thì đã…: X了就X了",
+  "pattern": "X 了就 X 了，+ cách nhìn / hệ quả",
+  "explain": "Chấp nhận sự việc đã xảy ra và chuyển sang cách xử lý hoặc thái độ tiếp theo.",
+  "cn": "错了就错了，重要的是以后别再犯。",
+  "py": "Cuò le jiù cuò le, zhòngyào de shì yǐhòu bié zài fàn.",
+  "vi": "Sai thì cũng đã sai rồi, quan trọng là sau này đừng mắc lại.",
+  "topic": "Thời, thể & trạng thái"
+ },
+ {
+  "level": 6,
+  "title": "Đặt… vào thế…: 把 + bổ ngữ",
+  "pattern": "tác nhân / sự việc + 把 + tân ngữ + V + bổ ngữ",
+  "explain": "Mở rộng câu 把 để nhấn mạnh kết quả bất ngờ hoặc trạng thái do hành động gây ra.",
+  "cn": "这场大雨把道路冲坏了。",
+  "py": "Zhè chǎng dàyǔ bǎ dàolù chōng huài le.",
+  "vi": "Trận mưa lớn này làm hỏng con đường.",
+  "topic": "Bổ ngữ & kết quả"
+ },
+ {
+  "level": 6,
+  "title": "Chỉ cần… là…: 放着……不……",
+  "pattern": "放着 + cơ hội / điều sẵn có + 不 + hành động",
+  "explain": "Mẫu khẩu ngữ thường mang sắc thái trách nhẹ: có điều kiện sẵn mà lại không tận dụng.",
+  "cn": "放着这么好的机会不试一试，太可惜了。",
+  "py": "Fàngzhe zhème hǎo de jīhuì bù shì yi shì, tài kěxī le.",
+  "vi": "Có cơ hội tốt thế này mà không thử thì thật đáng tiếc.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Không những… mà còn…: 既…又 (văn viết)",
+  "pattern": "既 + ý 1，又 + ý 2",
+  "explain": "Trong văn viết, 既……又…… cân bằng hai đặc tính hoặc hai mặt của một sự việc.",
+  "cn": "这个方案既节约资源，又降低了风险。",
+  "py": "Zhège fāng’àn jì jiéyuē zīyuán, yòu jiàngdī le fēngxiǎn.",
+  "vi": "Phương án này vừa tiết kiệm tài nguyên vừa giảm rủi ro.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Miễn là… thì…: 只要 (mở rộng)",
+  "pattern": "只要 + điều kiện充分，就 / 便 + kết quả",
+  "explain": "Nhấn mạnh một điều kiện đủ để kết quả có thể đạt được; thường dùng trong lập luận.",
+  "cn": "只要目标明确，方法总会找到。",
+  "py": "Zhǐyào mùbiāo míngquè, fāngfǎ zǒng huì zhǎodào.",
+  "vi": "Chỉ cần mục tiêu rõ ràng thì rồi sẽ tìm được phương pháp.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Cấu trúc nhượng bộ mở rộng",
+  "pattern": "无论 / 不管 / 就算 + điều kiện，都 / 也 + kết luận",
+  "explain": "Chọn từ nối theo sắc thái: 无论 thiên văn viết; 不管 thông dụng; 就算 nêu giả thiết nhượng bộ.",
+  "cn": "无论面对什么挑战，我们都要保持冷静。",
+  "py": "Wúlùn miànduì shénme tiǎozhàn, wǒmen dōu yào bǎochí lěngjìng.",
+  "vi": "Dù đối mặt với thử thách nào, chúng ta cũng phải giữ bình tĩnh.",
+  "topic": "Liên kết câu & lập luận"
+ },
+ {
+  "level": 6,
+  "title": "Lặp kết cấu hai phía: 一…一…",
+  "pattern": "一 + lượng từ / hành động A，一 + lượng từ / hành động B",
+  "explain": "Dùng để miêu tả hai hành động hoặc tình huống diễn ra song song/luân phiên; có nhiều dạng cố định.",
+  "cn": "他一边整理资料，一边回答大家的问题。",
+  "py": "Tā yìbiān zhěnglǐ zīliào, yìbiān huídá dàjiā de wèntí.",
+  "vi": "Anh ấy vừa sắp xếp tài liệu vừa trả lời câu hỏi của mọi người.",
+  "topic": "Số lượng & đo lường"
+ },
+ {
+  "level": 6,
+  "title": "Chuyển đề tài bằng 至于",
+  "pattern": "至于 + chủ đề mới，+ nhận định riêng",
+  "explain": "Tách một nội dung ra khỏi phần đang nói và chuyển sang bàn riêng; thường dùng trong diễn ngôn.",
+  "cn": "至于费用问题，我们还需要进一步商量。",
+  "py": "Zhìyú fèiyòng wèntí, wǒmen hái xūyào jìnyíbù shāngliang.",
+  "vi": "Còn về chi phí, chúng ta vẫn cần bàn thêm.",
+  "topic": "Thời, thể & trạng thái"
+ }
+]
